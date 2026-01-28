@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.main_portfolio_container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.portfolio_container {
+  background-color: #1f1f1f;
+  padding: 28px 36px;
+  width: 400px;
+  border-radius: 8px;
+}
+
+.portfolio_candidate_profile_pic_container {
+  text-align: center;
+}
+
+.portfolio_candidate_profile_pic_container img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+}
+
+.portfolio_candidate_details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 26px 0;
+  gap: 8px;
+}
+
+.portfolio_candidate_details .portfolio_candidate_name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.portfolio_candidate_details .portfolio_candidate_place {
+  color: #c5f82a;
+  font-weight: 600;
+}
+
+.portfolio_candidate_about {
+  text-align: center;
+  font-weight: 400;
+}
+
+.portfolio_candidate_social_links {
+  display: flex;
+  flex-direction: column;
+  margin: 24px 0;
+  gap: 16px;
+}
+
+.portfolio_candidate_social_links .social_link {
+  padding: 16px;
+  background-color: #333333;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  text-shadow: none;
+  transition: text-shadow 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.portfolio_candidate_social_links .social_link:hover {
+  color: #edf7c0;
+  text-shadow: 0 0 15px #ecfdaf, 0 0 30px #ecfdaf, 0 0 45px #ecfdaf,
+    0 0 60px #ecfdaf;
+}
+
+.portfolio_candidate_social_links a {
+  text-decoration: none;
+  color: white;
+}
